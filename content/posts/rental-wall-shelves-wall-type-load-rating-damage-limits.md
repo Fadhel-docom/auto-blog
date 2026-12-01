@@ -3,7 +3,7 @@ title = "Rental Wall Shelves: Wall Type, Load Rating and Damage Limits"
 date = "2026-12-01T06:00:00+00:00"
 lastmod = "2026-12-01T06:00:00+00:00"
 description = "Before you drill in a rental, get permission, identify the wall and compare your load with the rating of the whole mounting system, not with the anchor packaging."
-image = "images/rental-wall-shelves-wall-type-load-rating-damage-limits-rating-chain.svg"
+image = "images/rental-wall-shelves-wall-type-load-rating-damage-limits-cover.jpg"
 images = ["images/rental-wall-shelves-wall-type-load-rating-damage-limits-rating-chain.svg", "images/rental-wall-shelves-wall-type-load-rating-damage-limits-leverage.svg", "images/rental-wall-shelves-wall-type-load-rating-damage-limits-load-check.svg"]
 tags = ["rental wall shelves", "wall shelf weight limit", "renter friendly shelves", "drywall anchors for shelves", "wall shelf load rating"]
 categories = ["Small Space Guides"]
@@ -163,4 +163,4 @@ The shelf, items and weights are hypothetical planning examples. Ratings are pro
 
 ## Image Credits
 
-The three diagrams are original graphics created for this guide.
+Cover image: AI-generated image via ChatGPT. The three diagrams are original graphics created for this guide.
