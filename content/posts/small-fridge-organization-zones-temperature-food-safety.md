@@ -1,7 +1,7 @@
 +++
 title = "Small Fridge Organization: Zones by Temperature and Food Safety"
-date = "2026-11-30T06:00:00+00:00"
-lastmod = "2026-11-30T06:00:00+00:00"
+date = "2026-12-01T06:00:00+00:00"
+lastmod = "2026-12-01T06:00:00+00:00"
 description = "Organize a small fridge with a thermometer check, one job per shelf, sealed raw meat on the lowest shelf and containers sized to measured shelf space."
 image = "images/small-fridge-organization-zones-temperature-food-safety-zones.svg"
 images = ["images/small-fridge-organization-zones-temperature-food-safety-zones.svg", "images/small-fridge-organization-zones-temperature-food-safety-shelf-fit.svg", "images/small-fridge-organization-zones-temperature-food-safety-storage-times.svg"]
