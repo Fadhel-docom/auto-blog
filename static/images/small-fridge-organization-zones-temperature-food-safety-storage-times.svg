@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Refrigerator storage times for common foods</title><desc id="d">Bar chart of storage times in a refrigerator at 40 degrees Fahrenheit or below: raw sausage 1 to 2 days, prepared egg chicken ham tuna and macaroni salads 3 to 4 days, bacon 1 week, opened hot dogs 1 week, raw eggs in shell 3 to 5 weeks.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">How long food waits: examples from the chart</text>
+<text x="60" y="118" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">Raw sausage (chicken, turkey, pork, beef)</text>
+<rect x="430" y="98" width="22" height="30" rx="4" fill="#dfe8ee" stroke="#6d8aa3" stroke-width="2"/>
+<rect x="430" y="98" width="11" height="30" rx="4" fill="#6d8aa3" stroke="#6d8aa3" stroke-width="2"/>
+<text x="464" y="120" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">1-2 days</text>
+<text x="60" y="180" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">Egg, chicken, ham, tuna, macaroni salad</text>
+<rect x="430" y="160" width="44" height="30" rx="4" fill="#dfe8ee" stroke="#6d8aa3" stroke-width="2"/>
+<rect x="430" y="160" width="33" height="30" rx="4" fill="#6d8aa3" stroke="#6d8aa3" stroke-width="2"/>
+<text x="486" y="182" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">3-4 days</text>
+<text x="60" y="242" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">Bacon</text>
+<rect x="430" y="222" width="77" height="30" rx="4" fill="#dfe8ee" stroke="#6d8aa3" stroke-width="2"/>
+<rect x="430" y="222" width="77" height="30" rx="4" fill="#6d8aa3" stroke="#6d8aa3" stroke-width="2"/>
+<text x="519" y="244" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">1 week</text>
+<text x="60" y="304" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">Hot dogs, opened package</text>
+<rect x="430" y="284" width="77" height="30" rx="4" fill="#dfe8ee" stroke="#6d8aa3" stroke-width="2"/>
+<rect x="430" y="284" width="77" height="30" rx="4" fill="#6d8aa3" stroke="#6d8aa3" stroke-width="2"/>
+<text x="519" y="306" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">1 week</text>
+<text x="60" y="366" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">Raw eggs in the shell</text>
+<rect x="430" y="346" width="385" height="30" rx="4" fill="#dfe8ee" stroke="#6d8aa3" stroke-width="2"/>
+<rect x="430" y="346" width="231" height="30" rx="4" fill="#6d8aa3" stroke="#6d8aa3" stroke-width="2"/>
+<text x="827" y="368" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">3-5 weeks</text>
+<text x="500" y="430" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">Dark part = shortest time listed, light part = longest time listed</text>
+<text x="500" y="456" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">Source: FoodSafety.gov Cold Food Storage Chart, refrigerator at 40 F (4 C) or below</text>
+<text x="500" y="482" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">The chart lists many more foods. Check it before you decide a food is still good.</text>
+</svg>
