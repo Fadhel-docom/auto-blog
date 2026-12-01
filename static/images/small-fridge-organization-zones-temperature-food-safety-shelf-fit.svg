@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Shelf-fit plan for a 22 by 13 inch refrigerator shelf</title><desc id="d">Top view of a shelf 22 inches wide and 13 inches deep. Eight containers of 5 by 4 inches fit in two rows of four, leaving 2 inches at the side and 5 inches clear at the back.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">Worked example: how many containers fit?</text>
+<rect x="60" y="90" width="352" height="208" rx="0" fill="#f8f5ee" stroke="#37443b" stroke-width="4"/>
+<rect x="60" y="90" width="352" height="80" rx="0" fill="#eef4ec" stroke="#4d6b55" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="236" y="131.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#4d6b55">5 in kept clear at the back: air and reach</text>
+<rect x="60" y="234" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="100.0" y="272.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="140" y="234" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="180.0" y="272.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="220" y="234" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="260.0" y="272.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="300" y="234" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="340.0" y="272.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="60" y="170" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="100.0" y="208.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="140" y="170" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="180.0" y="208.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="220" y="170" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="260.0" y="208.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="300" y="170" width="80" height="64" rx="0" fill="#d7b58c" stroke="#9b7955" stroke-width="2"/>
+<text x="340.0" y="208.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#5a4630">5 x 4</text>
+<rect x="380" y="170" width="32" height="128" rx="0" fill="#fff3f0" stroke="#b5533c" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="396" y="238.8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#b5533c">2 in</text>
+<line x1="60" y1="320" x2="412" y2="320" stroke="#37443b" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="236" y="342" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">22 in usable width (measured between rails and walls)</text>
+<line x1="434" y1="90" x2="434" y2="298" stroke="#37443b" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="448" y="194.0" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#37443b">13 in</text>
+<text x="560" y="130" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Across: 22 / 5 = 4.4, so 4 fit (20 in)</text>
+<text x="560" y="162" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Depth: 13 / 4 = 3.25, so 3 would fit</text>
+<text x="560" y="194" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">but 3 rows leave only 1 in</text>
+<text x="560" y="226" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Plan 2 rows: 2 x 4 = 8 containers</text>
+<text x="560" y="258" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Free at the back: 13 - 8 = 5 in</text>
+<text x="560" y="330" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">Example numbers only. Measure your own shelf,</text>
+<text x="560" y="350" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">vents and containers (with lids and handles).</text>
+</svg>
