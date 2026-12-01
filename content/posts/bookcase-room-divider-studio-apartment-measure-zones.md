@@ -3,7 +3,7 @@ title = "Bookcase as a Room Divider in a Studio: Measure Zones First"
 date = "2026-12-01T06:00:00+00:00"
 lastmod = "2026-12-01T06:00:00+00:00"
 description = "Use a bookcase to split a studio into zones without blocking the daily route: draw the plan, tape the walkway, test the gap and anchor the unit before loading it."
-image = "images/bookcase-room-divider-studio-apartment-measure-zones-studio-plan.svg"
+image = "images/bookcase-room-divider-studio-apartment-measure-zones-cover.jpg"
 images = ["images/bookcase-room-divider-studio-apartment-measure-zones-divider-jobs.svg", "images/bookcase-room-divider-studio-apartment-measure-zones-studio-plan.svg", "images/bookcase-room-divider-studio-apartment-measure-zones-stability-checklist.svg"]
 tags = ["bookcase room divider", "studio apartment layout", "room divider ideas", "open bookcase divider", "small apartment zoning"]
 categories = ["Living Room and Entry"]
@@ -157,4 +157,4 @@ The studio, the furniture and every measurement are hypothetical planning exampl
 
 ## Image Credits
 
-The three diagrams are original graphics created for this guide.
+Cover image: AI-generated image via ChatGPT. The three diagrams are original graphics created for this guide.
