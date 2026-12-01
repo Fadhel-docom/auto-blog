@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Fridge zones for a small refrigerator</title><desc id="d">Cross-section of a small refrigerator: ready-to-eat food on upper shelves, dairy and meal prep in the middle, raw meat sealed in a tray on the lowest shelf, produce in drawers, condiments and drinks in the door, eggs in their carton in the main compartment.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">A small fridge: one job per shelf</text>
+<rect x="50" y="70" width="520" height="420" rx="10" fill="#f8f5ee" stroke="#37443b" stroke-width="4"/>
+<rect x="66" y="76" width="490" height="88" rx="6" fill="#eef4ec" stroke="#4d6b55" stroke-width="2"/>
+<text x="311" y="116" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#4d6b55">Upper shelf: ready-to-eat</text>
+<text x="311" y="142" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">leftovers, cooked food, drinks to chill</text>
+<rect x="66" y="176" width="490" height="88" rx="6" fill="#eef4ec" stroke="#4d6b55" stroke-width="2"/>
+<text x="311" y="216" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#4d6b55">Middle shelf: everyday</text>
+<text x="311" y="242" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">dairy, meal prep, eggs in their carton</text>
+<rect x="66" y="276" width="490" height="78" rx="6" fill="#fff3f0" stroke="#b5533c" stroke-width="2"/>
+<text x="311" y="311" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#b5533c">Lowest shelf: raw meat</text>
+<text x="311" y="337" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">sealed leakproof tray or bag, nothing below it</text>
+<rect x="66" y="366" width="490" height="118" rx="6" fill="#dfe8ee" stroke="#6d8aa3" stroke-width="2"/>
+<text x="311" y="421" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#6d8aa3">Drawers: produce</text>
+<text x="311" y="447" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">follow the labels on the drawers</text>
+<rect x="590" y="70" width="150" height="420" rx="10" fill="#fff" stroke="#37443b" stroke-width="3"/>
+<text x="665" y="100" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#37443b">Door</text>
+<text x="665" y="135" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">sauces,</text>
+<text x="665" y="156" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">condiments,</text>
+<text x="665" y="177" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">juice</text>
+<text x="665" y="260" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#b5533c">Eggs stay in</text>
+<text x="665" y="280" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#b5533c">the main</text>
+<text x="665" y="300" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#b5533c">compartment</text>
+<text x="860" y="130" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Rule 1: read an appliance</text>
+<text x="860" y="160" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">thermometer, 40 F or below</text>
+<text x="860" y="190" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Rule 2: raw meat sealed,</text>
+<text x="860" y="220" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">lowest shelf</text>
+<text x="860" y="250" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Rule 3: measure the shelf</text>
+<text x="860" y="280" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">before buying a bin</text>
+<text x="860" y="330" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#58655b">Source: FoodSafety.gov</text>
+<text x="860" y="350" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#58655b">guidance on temperature</text>
+<text x="860" y="370" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#58655b">and storing raw meat</text>
+</svg>
