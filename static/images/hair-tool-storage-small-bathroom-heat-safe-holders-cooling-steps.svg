@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">From use to storage: four steps for a hair straightener or curling tong</title><desc id="d">Four numbered boxes in a row: switch off and unplug, cool on a heat-resistant surface, store in a holder or pouch only when fully cool, keep unplugged with the cord loose and not wrapped around the tool.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">Cool first, store second</text>
+<rect x="40" y="110" width="210" height="250" rx="10" fill="#fff3f0" stroke="#b5533c" stroke-width="3"/>
+<circle cx="145" cy="150" r="22" fill="#b5533c" stroke="#b5533c" stroke-width="2"/>
+<text x="145" y="158" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#fff">1</text>
+<text x="145" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#b5533c">Switch off</text>
+<text x="145" y="248" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">and unplug</text>
+<line x1="252" y1="235" x2="276" y2="235" stroke="#37443b" stroke-width="3" marker-end="url(#b)"/>
+<rect x="280" y="110" width="210" height="250" rx="10" fill="#fff3f0" stroke="#b5533c" stroke-width="3"/>
+<circle cx="385" cy="150" r="22" fill="#b5533c" stroke="#b5533c" stroke-width="2"/>
+<text x="385" y="158" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#fff">2</text>
+<text x="385" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#b5533c">Cool down</text>
+<text x="385" y="248" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">on a heat-resistant</text>
+<text x="385" y="271" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">surface, dry and away</text>
+<text x="385" y="294" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">from towels</text>
+<line x1="492" y1="235" x2="516" y2="235" stroke="#37443b" stroke-width="3" marker-end="url(#b)"/>
+<rect x="520" y="110" width="210" height="250" rx="10" fill="#eef4ec" stroke="#4d6b55" stroke-width="3"/>
+<circle cx="625" cy="150" r="22" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="625" y="158" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#fff">3</text>
+<text x="625" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#4d6b55">Fully cool</text>
+<text x="625" y="248" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">then it may go into a</text>
+<text x="625" y="271" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">holder or heat-proof</text>
+<text x="625" y="294" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">pouch</text>
+<line x1="732" y1="235" x2="756" y2="235" stroke="#37443b" stroke-width="3" marker-end="url(#b)"/>
+<rect x="760" y="110" width="210" height="250" rx="10" fill="#eef4ec" stroke="#4d6b55" stroke-width="3"/>
+<circle cx="865" cy="150" r="22" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="865" y="158" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#fff">4</text>
+<text x="865" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#4d6b55">Store unplugged</text>
+<text x="865" y="248" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">cord loose, not</text>
+<text x="865" y="271" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">wrapped around the</text>
+<text x="865" y="294" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">tool</text>
+<text x="500" y="420" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#58655b">Based on Electrical Safety First advice for straighteners and tongs:</text>
+<text x="500" y="446" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#58655b">unplug, cool on a heat-resistant surface, pouch only when cool, do not wrap the cable.</text>
+</svg>
