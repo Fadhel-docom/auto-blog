@@ -3,7 +3,7 @@ title = "Hair Tool Storage for Small Bathrooms: Safe Holders and Cords"
 date = "2026-12-01T06:00:00+00:00"
 lastmod = "2026-12-01T06:00:00+00:00"
 description = "Store hair dryers and straighteners in a small bathroom with a cooling spot, safe cord habits and holders sized to a measured cabinet, using CPSC and electrical-safety advice."
-image = "images/hair-tool-storage-small-bathroom-heat-safe-holders-cooling-steps.svg"
+image = "images/hair-tool-storage-small-bathroom-heat-safe-holders-cover.jpg"
 images = ["images/hair-tool-storage-small-bathroom-heat-safe-holders-cooling-steps.svg", "images/hair-tool-storage-small-bathroom-heat-safe-holders-cabinet-fit.svg", "images/hair-tool-storage-small-bathroom-heat-safe-holders-fall-test.svg"]
 tags = ["hair tool storage", "hair dryer storage", "straightener storage", "small bathroom", "bathroom cord organization"]
 categories = ["Bathroom and Laundry"]
@@ -172,4 +172,4 @@ The cabinet, holders and measurements are hypothetical planning examples. Electr
 
 ## Image Credits
 
-The three diagrams are original graphics created for this guide.
+Cover image: AI-generated image via ChatGPT. The three diagrams are original graphics created for this guide.
