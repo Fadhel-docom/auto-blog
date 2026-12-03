@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Four jobs a bookcase divider can do in a studio</title><desc id="d">Four cards: hide the bed from the entrance, separate a desk from the living area, mark an entry zone, and add storage. A note says an open bookcase is not soundproof and gives only partial privacy.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">What does the divider have to do?</text>
+<rect x="40" y="90" width="210" height="230" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="145" y="135" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#4d6b55">Hide the bed</text>
+<text x="145" y="162" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">from the front door</text>
+<text x="145" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">Solid back or baskets</text>
+<text x="145" y="236" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">block the view</text>
+<rect x="280" y="90" width="210" height="230" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="385" y="135" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#4d6b55">Separate a desk</text>
+<text x="385" y="162" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">from the sofa</text>
+<text x="385" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">Open shelves keep light</text>
+<text x="385" y="236" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">and sightlines</text>
+<rect x="520" y="90" width="210" height="230" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="625" y="135" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#4d6b55">Mark an entry</text>
+<text x="625" y="162" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">just inside the door</text>
+<text x="625" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">Low unit with a bench or</text>
+<text x="625" y="236" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">hooks beside it</text>
+<rect x="760" y="90" width="210" height="230" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="865" y="135" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#4d6b55">Add storage</text>
+<text x="865" y="162" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">between two zones</text>
+<text x="865" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">Load both sides, heavy</text>
+<text x="865" y="236" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">items low</text>
+<rect x="40" y="350" width="920" height="110" rx="10" fill="#fff3f0" stroke="#b5533c" stroke-width="2"/>
+<text x="500" y="390" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#b5533c">Decide the job first. The job decides the height, the back panel and how open the unit is.</text>
+<text x="500" y="424" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">A bookcase gives partial privacy and little sound control. If you need either, add a screen or a curtain.</text>
+</svg>
