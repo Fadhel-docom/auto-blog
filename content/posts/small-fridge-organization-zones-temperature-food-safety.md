@@ -176,8 +176,8 @@ A ten-minute check before each shopping trip is enough for most households. Read
 
 ## Sources and limits
 
-- [FoodSafety.gov, Four Steps to Food Safety](https://web.archive.org/web/2025/https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety): refrigerator at 40 F (4 C) or below and freezer at 0 F (-18 C) or below, appliance thermometer, refrigerating perishable food within 2 hours (1 hour above 90 F), shallow containers for leftovers, raw meat in containers or sealed leakproof bags, and eggs kept in the main compartment rather than the door.
-- [FoodSafety.gov, Cold Food Storage Chart](https://web.archive.org/web/2025/https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts): refrigerator times for the example foods in the chart above, at a refrigerator temperature of 40 F (4 C) or below.
+- [FoodSafety.gov, Four Steps to Food Safety](https://web.archive.org/web/20260109223917/https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety): refrigerator at 40 F (4 C) or below and freezer at 0 F (-18 C) or below, appliance thermometer, refrigerating perishable food within 2 hours (1 hour above 90 F), shallow containers for leftovers, raw meat in containers or sealed leakproof bags, and eggs kept in the main compartment rather than the door.
+- [FoodSafety.gov, Cold Food Storage Chart](https://web.archive.org/web/20251229122130/https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts): refrigerator times for the example foods in the chart above, at a refrigerator temperature of 40 F (4 C) or below.
 
 The shelf, container and measurements are hypothetical planning examples. Fridge layouts, vents and special compartments differ by model, so follow your manual. The storage times apply to the foods and conditions named in the chart.
 
