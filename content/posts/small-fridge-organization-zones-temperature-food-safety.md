@@ -33,7 +33,7 @@ Place it on the middle shelf, close the door and read it after several hours. Re
 
 The food comes first while you do that. FoodSafety.gov's power outage chart treats perishable food that has been at 40 F (4 C) or above for more than 2 hours as food to throw away or check carefully, with raw or leftover cooked meat, poultry, fish and seafood among the items to discard. It also says never to taste food to judge its safety, and that when in doubt you should throw it out. A new bin layout cannot fix a fridge that is too warm.
 
-The same page gives a time rule for groceries: refrigerate perishable food within 2 hours, or within 1 hour if it has been somewhere above 90 F (32 C), such as a hot car. In a small fridge that rule has a practical meaning. Keep one cleared spot near the front where new groceries can go the moment you get home.
+The Four Steps page also gives a time rule for groceries: refrigerate perishable food within 2 hours, or within 1 hour if it has been somewhere above 90 F (32 C), such as a hot car. In a small fridge that rule has a practical meaning. Keep one cleared spot near the front where new groceries can go the moment you get home.
 
 ![Cross-section of a small refrigerator showing ready-to-eat food on the upper shelf, everyday items in the middle, raw meat in a sealed tray on the lowest shelf, produce in drawers and condiments in the door](../images/small-fridge-organization-zones-temperature-food-safety-zones.svg)
 
