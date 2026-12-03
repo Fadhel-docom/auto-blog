@@ -1,7 +1,7 @@
 +++
 title = "Small Fridge Organization: Zones by Temperature and Food Safety"
 date = "2026-12-01T06:00:00+00:00"
-lastmod = "2026-12-01T06:00:00+00:00"
+lastmod = "2026-12-03T20:49:00+00:00"
 description = "Organize a small fridge with a thermometer check, one job per shelf, sealed raw meat on the lowest shelf and containers sized to measured shelf space."
 image = "images/small-fridge-organization-zones-temperature-food-safety-cover.jpg"
 images = ["images/small-fridge-organization-zones-temperature-food-safety-zones.svg", "images/small-fridge-organization-zones-temperature-food-safety-shelf-fit.svg", "images/small-fridge-organization-zones-temperature-food-safety-storage-times.svg"]
@@ -29,7 +29,9 @@ This guide covers the temperature check, a zone map for a small fridge, a contai
 
 A dial setting is a setting, not a measurement. FoodSafety.gov says the refrigerator should be set to 40 F (4 C) or below and the freezer to 0 F (-18 C) or below, and it tells you to use an appliance thermometer to be sure. A thermometer costs little and settles the question.
 
-Place it on the middle shelf, close the door and read it after several hours. Read it at the same time on three different days, because a fridge that was just opened or just stocked will read warm. If the number stays above 40 F, lower the setting one notch and check again the next day. If it will not come down, look at the door seal and the vents before blaming the layout, or read the manual for the fault checks. A new bin layout cannot fix a fridge that is too warm.
+Place it on the middle shelf, close the door and read it after several hours. Read it at the same time on three different days, because a fridge that was just opened or just stocked will read warm. If the number is above 40 F, treat it as a fault to fix now, not a note for later. Lower the setting one notch, read the thermometer again after several hours, and keep adjusting and checking until it holds at 40 F or below. If it will not come down, look at the door seal and the vents, read the manual for the fault checks and consider a repair.
+
+The food comes first while you do that. FoodSafety.gov's power outage chart treats perishable food that has been at 40 F (4 C) or above for more than 2 hours as food to throw away or check carefully, with raw or leftover cooked meat, poultry, fish and seafood among the items to discard. It also says never to taste food to judge its safety, and that when in doubt you should throw it out. A new bin layout cannot fix a fridge that is too warm.
 
 The same page gives a time rule for groceries: refrigerate perishable food within 2 hours, or within 1 hour if it has been somewhere above 90 F (32 C), such as a hot car. In a small fridge that rule has a practical meaning. Keep one cleared spot near the front where new groceries can go the moment you get home.
 
@@ -177,6 +179,7 @@ A ten-minute check before each shopping trip is enough for most households. Read
 ## Sources and limits
 
 - [FoodSafety.gov, Four Steps to Food Safety](https://web.archive.org/web/20260109223917/https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety): refrigerator at 40 F (4 C) or below and freezer at 0 F (-18 C) or below, appliance thermometer, refrigerating perishable food within 2 hours (1 hour above 90 F), shallow containers for leftovers, raw meat in containers or sealed leakproof bags, and eggs kept in the main compartment rather than the door.
+- [FoodSafety.gov, Food Safety During Power Outage](https://web.archive.org/web/20260101011017/https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage): perishable food that has been at 40 F (4 C) or above for more than 2 hours, including raw or leftover cooked meat, poultry, fish and seafood, is to be discarded; never taste food to judge its safety; when in doubt, throw it out.
 - [FoodSafety.gov, Cold Food Storage Chart](https://web.archive.org/web/20251229122130/https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts): refrigerator times for the example foods in the chart above, at a refrigerator temperature of 40 F (4 C) or below.
 
 The shelf, container and measurements are hypothetical planning examples. Fridge layouts, vents and special compartments differ by model, so follow your manual. The storage times apply to the foods and conditions named in the chart.
