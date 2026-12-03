@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Cabinet fit check for two hair tool holders</title><desc id="d">Front view of a cabinet 16 inches wide and 11 inches tall. Two holders 5 inches wide with 1 inch gaps fit across the width using 13 inches, but a 12 inch tall holder is 1 inch too tall for the 11 inch opening.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">Worked example: width fits, height does not</text>
+<rect x="50" y="100" width="320" height="220" rx="0" fill="#f8f5ee" stroke="#37443b" stroke-width="4"/>
+<text x="210" y="346" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">cabinet opening: 16 in wide x 11 in tall</text>
+<rect x="70" y="80" width="100" height="240" rx="6" fill="#fff3f0" stroke="#b5533c" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="120.0" y="210.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#b5533c">holder</text>
+<text x="120.0" y="232.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#b5533c">5 x 12 in</text>
+<rect x="190" y="80" width="100" height="240" rx="6" fill="#fff3f0" stroke="#b5533c" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="240.0" y="210.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#b5533c">holder</text>
+<text x="240.0" y="232.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#b5533c">5 x 12 in</text>
+<line x1="386" y1="100" x2="386" y2="320" stroke="#37443b" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="398" y="215.0" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#37443b">11 in</text>
+<text x="210" y="92" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#b5533c">top edge: 1 in of each holder sticks out</text>
+<text x="490" y="130" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Width: 5 + 5 + 1 + 1 + 1 = 13 in</text>
+<text x="490" y="164" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">13 in fits inside 16 in, 3 in left over</text>
+<text x="490" y="198" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">Height: holder 12 in, opening 11 in</text>
+<text x="490" y="232" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#37443b">12 &gt; 11, so it does NOT fit upright</text>
+<rect x="490" y="290" width="460" height="150" rx="8" fill="#eef4ec" stroke="#4d6b55" stroke-width="2"/>
+<text x="508" y="320" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#4d6b55">Fixes that keep the same cabinet:</text>
+<text x="508" y="348" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">- choose a holder 10 in tall or less</text>
+<text x="508" y="374" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">- lay it flat in an 11 x 3 in tray</text>
+<text x="508" y="400" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#37443b">- mount a low holder inside the door</text>
+</svg>

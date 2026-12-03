@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Planned shelf load compared with two example ratings</title><desc id="d">Horizontal bars on one kilogram scale: planned contents of 3.5 kilograms, an 8 kilogram rating for the shelf on board material over joists, and a 20 kilogram rating on concrete, brick or wooden joists. The planned load is 44 percent of 8 kilograms and 18 percent of 20 kilograms.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">Worked example: 3.5 kg on a wall shelf</text>
+<text x="60" y="100" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">Planned contents</text>
+<rect x="60" y="112" width="70.0" height="34" rx="4" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="144.0" y="136" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">3.5 kg (7.7 lb)</text>
+<text x="60" y="192" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">Rating: board material on joists</text>
+<rect x="60" y="204" width="160" height="34" rx="4" fill="#b5533c" stroke="#b5533c" stroke-width="2"/>
+<text x="234" y="228" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">8 kg (18 lb)</text>
+<text x="60" y="284" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">Rating: concrete, brick or wooden joists</text>
+<rect x="60" y="296" width="400" height="34" rx="4" fill="#6d8aa3" stroke="#6d8aa3" stroke-width="2"/>
+<text x="474" y="320" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#37443b">20 kg (44 lb)</text>
+<text x="500" y="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#37443b">3.5 / 8 = 44% of the lower rating      3.5 / 20 = 18% of the higher rating</text>
+<text x="500" y="432" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#b5533c">Same shelf, different wall, different limit. If you cannot tell which wall you have, do not install yet.</text>
+<text x="500" y="470" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#58655b">Ratings are the IKEA LACK wall shelf figures, used only as an example of how ratings change by wall type.</text>
+</svg>

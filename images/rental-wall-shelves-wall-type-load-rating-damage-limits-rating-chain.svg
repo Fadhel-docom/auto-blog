@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">A wall shelf is a chain: the weakest link sets the limit</title><desc id="d">Four linked boxes: shelf and bracket rating, fasteners, wall material and installation. A result box says the lowest rating that applies to the whole installation is the limit.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">Read the rating as one system</text>
+<rect x="40" y="100" width="200" height="150" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="140" y="160" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#4d6b55">Shelf and bracket</text>
+<text x="140" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">the maker rating</text>
+<line x1="244" y1="175" x2="276" y2="175" stroke="#37443b" stroke-width="3" marker-end="url(#b)"/>
+<rect x="280" y="100" width="200" height="150" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="380" y="160" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#4d6b55">Fasteners</text>
+<text x="380" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">screws or anchors</text>
+<line x1="484" y1="175" x2="516" y2="175" stroke="#37443b" stroke-width="3" marker-end="url(#b)"/>
+<rect x="520" y="100" width="200" height="150" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="620" y="160" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#4d6b55">Wall material</text>
+<text x="620" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">board, plaster, masonry, tile</text>
+<line x1="724" y1="175" x2="756" y2="175" stroke="#37443b" stroke-width="3" marker-end="url(#b)"/>
+<rect x="760" y="100" width="200" height="150" rx="10" fill="#f8f5ee" stroke="#4d6b55" stroke-width="3"/>
+<text x="860" y="160" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#4d6b55">Installation</text>
+<text x="860" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#58655b">spacing, stud or no stud</text>
+<rect x="40" y="300" width="920" height="130" rx="10" fill="#fff3f0" stroke="#b5533c" stroke-width="3"/>
+<text x="500" y="345" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#b5533c">Your limit = the lowest rating that applies to the whole installation</text>
+<text x="500" y="380" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">Example: the same IKEA LACK shelf is rated 8 kg on board material over joists</text>
+<text x="500" y="404" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#37443b">and 20 kg on concrete, light-weight concrete, brick or wooden joists.</text>
+<text x="500" y="470" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400" fill="#58655b">Never carry a rating from one shelf, wall or anchor package to another.</text>
+</svg>

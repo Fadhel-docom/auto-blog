@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d">
+<title id="t">Stability checklist for a bookcase divider</title><desc id="d">Five checks with tick marks: anchor to the wall or floor, heavy items low, nothing tempting to climb for on high shelves, TVs on a low stable base and not on the divider, follow the maker instructions and keep the back panel.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#37443b"/></marker></defs>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="500" y="38" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#37443b">Before you load it: five checks</text>
+<rect x="60" y="85" width="880" height="58" rx="8" fill="#eef4ec" stroke="#4d6b55" stroke-width="2"/>
+<circle cx="100" cy="114" r="16" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="100" y="121" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#fff">v</text>
+<text x="135" y="121" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#37443b">Anchored to the wall or floor with the hardware the maker supplies</text>
+<rect x="60" y="159" width="880" height="58" rx="8" fill="#eef4ec" stroke="#4d6b55" stroke-width="2"/>
+<circle cx="100" cy="188" r="16" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="100" y="195" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#fff">v</text>
+<text x="135" y="195" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#37443b">Heavier items on the lower shelves</text>
+<rect x="60" y="233" width="880" height="58" rx="8" fill="#eef4ec" stroke="#4d6b55" stroke-width="2"/>
+<circle cx="100" cy="262" r="16" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="100" y="269" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#fff">v</text>
+<text x="135" y="269" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#37443b">Toys and remotes kept off the high shelves</text>
+<rect x="60" y="307" width="880" height="58" rx="8" fill="#eef4ec" stroke="#4d6b55" stroke-width="2"/>
+<circle cx="100" cy="336" r="16" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="100" y="343" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#fff">v</text>
+<text x="135" y="343" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#37443b">No TV on top of the divider: use a low, stable base</text>
+<rect x="60" y="381" width="880" height="58" rx="8" fill="#f8f5ee" stroke="#4d6b55" stroke-width="2"/>
+<circle cx="100" cy="410" r="16" fill="#4d6b55" stroke="#4d6b55" stroke-width="2"/>
+<text x="100" y="417" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#fff">v</text>
+<text x="135" y="417" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#37443b">Maker instructions followed; back panel left in place</text>
+<text x="500" y="470" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#58655b">Based on CPSC Anchor It! guidance. Hardware and wall type vary: follow the instructions that came with your unit.</text>
+</svg>
