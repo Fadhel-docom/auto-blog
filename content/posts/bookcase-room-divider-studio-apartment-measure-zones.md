@@ -1,7 +1,7 @@
 +++
 title = "Bookcase as a Room Divider in a Studio: Measure Zones First"
 date = "2026-12-01T06:00:00+00:00"
-lastmod = "2026-12-01T06:00:00+00:00"
+lastmod = "2026-12-03T20:49:00+00:00"
 description = "Use a bookcase to split a studio into zones without blocking the daily route: draw the plan, tape the walkway, test the gap and anchor the unit before loading it."
 image = "images/bookcase-room-divider-studio-apartment-measure-zones-cover.jpg"
 images = ["images/bookcase-room-divider-studio-apartment-measure-zones-divider-jobs.svg", "images/bookcase-room-divider-studio-apartment-measure-zones-studio-plan.svg", "images/bookcase-room-divider-studio-apartment-measure-zones-stability-checklist.svg"]
@@ -70,7 +70,7 @@ A bookcase that is out of reach of a wall is exactly the kind of unit people for
 What this means for a divider:
 
 - Use the anti-tip hardware that came with the unit and fixings that suit your wall.
-- A peninsula can be anchored to the wall it touches. An island needs a floor anchor or a unit designed to stand that way. If you cannot find a safe way to anchor it, choose a different divider.
+- A peninsula can be anchored to the wall it touches, if the maker's instructions allow it. An island can be anchored to the floor only if the maker's instructions allow that and describe an approved fixing method. Otherwise choose a low unit or a divider designed to stand free. If you cannot find a safe way to anchor it, choose a different divider.
 - If you rent, ask the landlord first. Anchorit.gov notes that for renters, repairing the wall after an anchor is removed takes only minutes.
 - Do not put a TV on top of the divider. CPSC advises a low, stable base for a TV.
 
