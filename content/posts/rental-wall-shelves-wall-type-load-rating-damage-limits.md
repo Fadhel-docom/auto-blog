@@ -1,7 +1,7 @@
 +++
 title = "Rental Wall Shelves: Wall Type, Load Rating and Damage Limits"
 date = "2026-12-01T06:00:00+00:00"
-lastmod = "2026-12-01T06:00:00+00:00"
+lastmod = "2026-12-03T20:49:00+00:00"
 description = "Before you drill in a rental, get permission, identify the wall and compare your load with the rating of the whole mounting system, not with the anchor packaging."
 image = "images/rental-wall-shelves-wall-type-load-rating-damage-limits-cover.jpg"
 images = ["images/rental-wall-shelves-wall-type-load-rating-damage-limits-rating-chain.svg", "images/rental-wall-shelves-wall-type-load-rating-damage-limits-leverage.svg", "images/rental-wall-shelves-wall-type-load-rating-damage-limits-load-check.svg"]
@@ -50,7 +50,7 @@ A shelf's manual usually says more than the box does. The IKEA LACK wall shelf s
 - fixed to concrete, light-weight concrete or brick: 20 kg (44 lb);
 - fixed to wooden joists: 20 kg (44 lb).
 
-The sheet also says to choose screws or fittings that suit the wall material and have enough load capacity. The same shelf has a limit that is more than twice as high on one wall as on another. That is the lesson. Those figures belong to that product and that installation. Do not carry them to a different shelf, a different anchor or a different wall.
+The sheet also says that wall mounting the LACK shelf requires 8 screws or fittings, that they are not included, and that you should choose ones that suit the wall material and have enough holding power. The ratings below therefore assume you have bought and fitted all 8 suitable fixings for your wall. The same shelf has a limit that is more than twice as high on one wall as on another. That is the lesson. Those figures belong to that product and that installation. Do not carry them to a different shelf, a different anchor or a different wall.
 
 Take the **lowest rating that applies** to your whole installation: the shelf, the bracket, the fastener and the wall. If any link has no rating you can find, it is unknown, and unknown means do not install yet.
 
@@ -91,7 +91,7 @@ Suppose a small display shelf will hold three books of 0.8 kg each, a small plan
 - **If the shelf is rated like the IKEA example on board material over joists:** 3.5 / 8 = 44% of the rating.
 - **If it is on concrete, brick or wooden joists with that example's fittings:** 3.5 / 20 = 18% of the rating.
 
-The same load sits comfortably in one case and uses nearly half the limit in the other, with no margin for a heavier book later. The numbers are only an example. Use the rating in your shelf's own manual, for the wall you really have and the fixings you really use. If the wall, the fasteners or the bracket differ from the manual, the figures do not apply.
+The same load sits comfortably in one case and uses nearly half the limit in the other, with no margin for a heavier book later. The numbers are only an example, and they assume all 8 suitable fixings that IKEA says are not included. Use the rating in your shelf's own manual, for the wall you really have and the fixings you really use. If the wall, the fasteners or the bracket differ from the manual, the figures do not apply.
 
 ![Bar chart comparing a planned load of 3.5 kilograms with example ratings of 8 and 20 kilograms: 44 percent of the lower rating and 18 percent of the higher one](../images/rental-wall-shelves-wall-type-load-rating-damage-limits-load-check.svg)
 
@@ -115,6 +115,7 @@ Copy the checks onto paper and fill in your own numbers.
 | Wall type | drywall over studs / plaster / masonry / tile / unknown | Identified with confidence |
 | Exact shelf model and manual | yes / no | Manual saved |
 | Fasteners match the manual and the wall | yes / no | Yes |
+| Number of fixings the manual requires | ______ | You have all of them, suited to the wall |
 | Total planned contents | ______ kg / ______ lb | Counted item by item |
 | Lowest rating that applies | ______ kg / ______ lb | Well above the contents |
 | Any answer unknown | yes / no | If yes, do not install yet |
