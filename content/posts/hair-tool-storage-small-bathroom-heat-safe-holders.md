@@ -1,7 +1,7 @@
 +++
 title = "Hair Tool Storage for Small Bathrooms: Safe Holders and Cords"
 date = "2026-12-01T06:00:00+00:00"
-lastmod = "2026-12-01T06:00:00+00:00"
+lastmod = "2026-12-03T20:49:00+00:00"
 description = "Store hair dryers and straighteners in a small bathroom with a cooling spot, safe cord habits and holders sized to a measured cabinet, using CPSC and electrical-safety advice."
 image = "images/hair-tool-storage-small-bathroom-heat-safe-holders-cover.jpg"
 images = ["images/hair-tool-storage-small-bathroom-heat-safe-holders-cooling-steps.svg", "images/hair-tool-storage-small-bathroom-heat-safe-holders-cabinet-fit.svg", "images/hair-tool-storage-small-bathroom-heat-safe-holders-fall-test.svg"]
@@ -37,7 +37,7 @@ Organization here is partly safety design. The holder and the spot matter as muc
 
 ## Build a cooling spot first
 
-Before you buy any holder, decide where a hot tool goes for the few minutes after you finish. Electrical Safety First says to unplug a straightener or tong once you have finished and let it cool on a heat-resistant surface, and not to store it in any heat-proof pouch until it has cooled. Some models come with a heat-proof pouch or an insulated mat, and those help, but they do not remove the cooling step.
+Before you buy any holder, decide where a hot tool goes for the few minutes after you finish. Electrical Safety First says to unplug a straightener or tong once you have finished and let it cool on a heat-resistant surface, and not to store it in any heat-proof pouch until it has cooled. Some models come with a heat-proof pouch or an insulated mat, and those help, but they do not remove the cooling step. How long a tool takes to cool depends on the model, so follow the maker's instructions and wait until the barrel or plates feel cool to the touch instead of counting a fixed number of minutes.
 
 A good cooling spot is:
 
@@ -103,12 +103,12 @@ Then check each dimension separately. A holder that fits across the width can st
 
 ## Worked example: a 16 inch cabinet
 
-Suppose the clear width of a cabinet is 16 inches and its height is 11 inches. You want two vertical holders, each 5 inches wide and 12 inches tall.
+Suppose the clear width of a cabinet is 16 inches, its height is 11 inches and its depth is 14 inches. You want two vertical holders, each 5 inches wide and 12 inches tall.
 
 - **Width:** 5 + 5 inches of holder, plus a 1 inch gap on each side and 1 inch between them, comes to 5 + 5 + 1 + 1 + 1 = 13 inches. That fits within 16 inches and leaves 3 inches.
 - **Height:** the holder is 12 inches tall and the opening is 11 inches. It does not fit upright, even though the width works.
 
-There are three ways to fix this without buying a bigger cabinet. Choose a holder that is 10 inches tall or less. Lay the tool flat in a tray, which in this example takes about 11 by 3 inches of the shelf and fits easily on a 16 inch shelf. Or mount a low holder inside the cabinet door so that the shelf stays free. The numbers are hypothetical. The habit to keep is to check width, height and depth one at a time.
+There are three ways to fix this without buying a bigger cabinet. Choose a holder that is 10 inches tall or less. Lay the tool flat in a tray, which in this example takes about 11 by 3 inches of the shelf and fits a shelf 16 inches wide and 14 inches deep with room to spare. Measure the depth of your own shelf before you rely on a flat tray. Or mount a low holder inside the cabinet door so that the shelf stays free. The numbers are hypothetical. The habit to keep is to check width, height and depth one at a time.
 
 ![Front view of a 16 by 11 inch cabinet with two 5 by 12 inch holders: the width check passes at 13 inches but the height check fails by 1 inch](../images/hair-tool-storage-small-bathroom-heat-safe-holders-cabinet-fit.svg)
 
