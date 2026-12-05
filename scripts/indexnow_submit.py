@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"logs"/"indexnow.json"
-SITE=os.getenv("SITE_URL","https://fadhel-docom.github.io/auto-blog").rstrip("/")
+SITE=os.getenv("SITE_URL","https://home-organization-ideas.pages.dev").rstrip("/")
 KEY=os.getenv("INDEXNOW_KEY","").strip()
 
 def save(data):
@@ -37,7 +37,7 @@ def main():
         if live!=KEY:
             save({**base,"status":"FAILED","reason":"IndexNow key file not live or mismatch","key_url":key_url,"url":url})
             return 1
-        payload={"host":"fadhel-docom.github.io","key":KEY,"keyLocation":key_url,"urlList":[url]}
+        payload={"host":SITE.split("//",1)[-1].split("/",1)[0],"key":KEY,"keyLocation":key_url,"urlList":[url]}
         req=urllib.request.Request("https://api.indexnow.org/IndexNow",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json; charset=utf-8"},method="POST")
         with urllib.request.urlopen(req,timeout=30) as r:
             status=r.status

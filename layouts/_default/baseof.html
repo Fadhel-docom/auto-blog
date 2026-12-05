@@ -75,6 +75,13 @@
     href="{{ .Permalink }}"
   >
 
+  {{ if eq .Section "tags" }}
+    <meta
+      name="robots"
+      content="noindex,follow"
+    >
+  {{ end }}
+
   {{ with .OutputFormats.Get "RSS" }}
     <link
       rel="alternate"
