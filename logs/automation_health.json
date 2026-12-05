@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T05:13:12+00:00",
+  "timestamp": "2026-12-05T16:41:15+00:00",
   "site": "https://home-organization-ideas.pages.dev/",
   "publishing": {
     "status": "PAUSED",
@@ -55,20 +55,20 @@
   },
   "runs": {
     "Health Monitor": {
-      "id": 47482672433,
+      "id": 47543437736,
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-05T05:13:01Z",
-      "updated_at": "2026-12-05T05:13:04Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/47482672433"
+      "created_at": "2026-12-05T16:41:05Z",
+      "updated_at": "2026-12-05T16:41:08Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/47543437736"
     },
     "Traffic Report": {
-      "id": 47278921419,
+      "id": 47531046848,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-04T06:07:46Z",
-      "updated_at": "2026-12-04T06:08:06Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/47278921419"
+      "created_at": "2026-12-05T14:31:51Z",
+      "updated_at": "2026-12-05T14:32:06Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/47531046848"
     }
   },
   "quality_gate": {
@@ -76,9 +76,9 @@
   },
   "traffic": {
     "status": "OK",
-    "visitors_today": 0,
-    "visitors_last_7_days": 9,
-    "visitors_this_month": 2,
+    "visitors_today": 58,
+    "visitors_last_7_days": 67,
+    "visitors_this_month": 60,
     "stats_today": [
       {
         "day": "2026-12-05",
@@ -91,10 +91,10 @@
           0,
           0,
           0,
+          1,
           0,
-          0,
-          0,
-          0,
+          6,
+          51,
           0,
           0,
           0,
@@ -108,7 +108,9 @@
           0,
           0
         ],
-        "daily": 0
+        "daily": 58,
+        "weekly": 58,
+        "monthly": 58
       }
     ]
   },
