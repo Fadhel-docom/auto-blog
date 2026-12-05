@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T05:03:53+00:00",
+  "timestamp": "2026-12-05T13:08:03+00:00",
   "site": "https://home-organization-ideas.pages.dev/",
   "golden": {
     "home": {
@@ -39,7 +39,7 @@
     "missing_text": [],
     "title": "Home Organization Ideas",
     "viewport": true,
-    "html_length": 148277
+    "html_length": 148281
   },
   "articles": [
     {
@@ -64,7 +64,7 @@
         "has_article": true
       },
       "required_failures": [],
-      "html_length": 36316
+      "html_length": 36320
     },
     {
       "url": "https://home-organization-ideas.pages.dev/posts/rental-wall-shelves-wall-type-load-rating-damage-limits/",
@@ -88,7 +88,7 @@
         "has_article": true
       },
       "required_failures": [],
-      "html_length": 34264
+      "html_length": 34268
     },
     {
       "url": "https://home-organization-ideas.pages.dev/posts/hair-tool-storage-small-bathroom-heat-safe-holders/",
@@ -112,7 +112,7 @@
         "has_article": true
       },
       "required_failures": [],
-      "html_length": 35341
+      "html_length": 35345
     },
     {
       "url": "https://home-organization-ideas.pages.dev/posts/bookcase-room-divider-studio-apartment-measure-zones/",
@@ -136,7 +136,7 @@
         "has_article": true
       },
       "required_failures": [],
-      "html_length": 32720
+      "html_length": 32724
     },
     {
       "url": "https://home-organization-ideas.pages.dev/posts/storage-ottoman-vs-coffee-table-with-drawers/",
@@ -160,7 +160,7 @@
         "has_article": true
       },
       "required_failures": [],
-      "html_length": 30059
+      "html_length": 30063
     }
   ],
   "responsive": {
