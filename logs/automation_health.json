@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T09:55:27+00:00",
+  "timestamp": "2026-12-12T04:47:27+00:00",
   "site": "https://home-organization-ideas.pages.dev/",
   "publishing": {
     "status": "PAUSED",
@@ -55,39 +55,65 @@
   },
   "runs": {
     "Health Monitor": {
-      "id": 48758668075,
+      "id": 48932639784,
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-11T09:55:15Z",
-      "updated_at": "2026-12-11T09:55:18Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/48758668075"
+      "created_at": "2026-12-12T04:47:14Z",
+      "updated_at": "2026-12-12T04:47:17Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/48932639784"
     },
     "Traffic Report": {
-      "id": 48646722443,
+      "id": 48886174694,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-10T21:02:06Z",
-      "updated_at": "2026-12-10T21:02:21Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/48646722443"
+      "created_at": "2026-12-11T22:08:59Z",
+      "updated_at": "2026-12-11T22:09:15Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/48886174694"
     }
   },
   "quality_gate": {
     "status": "UNAVAILABLE"
   },
   "traffic": {
-    "status": "UNAVAILABLE",
-    "reason": "HTTP 404"
+    "status": "OK",
+    "visitors_today": 0,
+    "visitors_last_7_days": 1,
+    "visitors_this_month": 61,
+    "stats_today": [
+      {
+        "day": "2026-12-12",
+        "hourly": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "daily": 0
+      }
+    ]
   },
   "alerts": [],
-  "issues": [
-    {
-      "type": "GoatCounter unavailable",
-      "traffic": {
-        "status": "UNAVAILABLE",
-        "reason": "HTTP 404"
-      }
-    }
-  ],
+  "issues": [],
   "publisher_steps": {},
   "secrets": {
     "INDEXNOW_KEY": "OK",
