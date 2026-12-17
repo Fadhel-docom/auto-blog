@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-16T16:08:56+00:00",
+  "timestamp": "2026-12-17T11:47:46+00:00",
   "status": "OK",
   "site": "homeorganizationideas.goatcounter.com",
-  "period_start": "2026-12-15T16:00:00+00:00",
-  "period_end": "2026-12-16T16:00:00+00:00",
+  "period_start": "2026-12-16T11:00:00+00:00",
+  "period_end": "2026-12-17T11:00:00+00:00",
   "visitors": 0,
   "stats": [
     {
-      "day": "2026-12-15",
+      "day": "2026-12-16",
       "hourly": [
         0,
         0,
@@ -37,7 +37,7 @@
       "daily": 0
     },
     {
-      "day": "2026-12-16",
+      "day": "2026-12-17",
       "hourly": [
         0,
         0,
