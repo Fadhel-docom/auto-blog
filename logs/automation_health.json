@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T10:42:07+00:00",
+  "timestamp": "2026-12-17T17:26:55+00:00",
   "site": "https://home-organization-ideas.pages.dev/",
   "publishing": {
     "status": "PAUSED",
@@ -46,8 +46,8 @@
   },
   "content": {
     "status": "OK",
-    "post": "bookcase-room-divider-studio-apartment-measure-zones.md",
-    "words": 1944,
+    "post": "rental-wall-shelves-wall-type-load-rating-damage-limits.md",
+    "words": 2081,
     "inline_images": 3,
     "unique_inline_images": 3,
     "h2": 13,
@@ -55,20 +55,20 @@
   },
   "runs": {
     "Health Monitor": {
-      "id": 50034060673,
+      "id": 50113738362,
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-17T10:41:50Z",
-      "updated_at": "2026-12-17T10:41:58Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/50034060673"
+      "created_at": "2026-12-17T17:26:33Z",
+      "updated_at": "2026-12-17T17:26:36Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/50113738362"
     },
     "Traffic Report": {
-      "id": 49842031761,
+      "id": 50045595734,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-16T16:08:45Z",
-      "updated_at": "2026-12-16T16:09:01Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/49842031761"
+      "created_at": "2026-12-17T11:47:29Z",
+      "updated_at": "2026-12-17T11:47:51Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/50045595734"
     }
   },
   "quality_gate": {
