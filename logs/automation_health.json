@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T18:04:51+00:00",
+  "timestamp": "2026-12-25T23:37:46+00:00",
   "site": "https://home-organization-ideas.pages.dev/",
   "publishing": {
     "status": "PAUSED",
@@ -55,12 +55,12 @@
   },
   "runs": {
     "Health Monitor": {
-      "id": 51826346506,
+      "id": 51865313550,
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-25T18:04:38Z",
-      "updated_at": "2026-12-25T18:04:45Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/51826346506"
+      "created_at": "2026-12-25T23:37:29Z",
+      "updated_at": "2026-12-25T23:37:37Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/51865313550"
     },
     "Traffic Report": {
       "id": 51784686716,
@@ -75,47 +75,19 @@
     "status": "UNAVAILABLE"
   },
   "traffic": {
-    "status": "OK",
-    "visitors_today": 4,
-    "visitors_last_7_days": 4,
-    "visitors_this_month": 65,
-    "stats_today": [
-      {
-        "day": "2026-12-25",
-        "hourly": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          3,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "daily": 4,
-        "weekly": 4,
-        "monthly": 4
-      }
-    ]
+    "status": "UNAVAILABLE",
+    "reason": "HTTP 404"
   },
   "alerts": [],
-  "issues": [],
+  "issues": [
+    {
+      "type": "GoatCounter unavailable",
+      "traffic": {
+        "status": "UNAVAILABLE",
+        "reason": "HTTP 404"
+      }
+    }
+  ],
   "publisher_steps": {},
   "secrets": {
     "INDEXNOW_KEY": "OK",
