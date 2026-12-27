@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T10:49:55+00:00",
+  "timestamp": "2026-12-27T17:37:58+00:00",
   "site": "https://home-organization-ideas.pages.dev/",
   "publishing": {
     "status": "PAUSED",
@@ -46,29 +46,29 @@
   },
   "content": {
     "status": "OK",
-    "post": "bookcase-room-divider-studio-apartment-measure-zones.md",
-    "words": 1944,
+    "post": "hair-tool-storage-small-bathroom-heat-safe-holders.md",
+    "words": 2326,
     "inline_images": 3,
     "unique_inline_images": 3,
-    "h2": 13,
+    "h2": 14,
     "faq": 6
   },
   "runs": {
     "Health Monitor": {
-      "id": 52097340872,
+      "id": 52146273403,
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-27T10:49:39Z",
-      "updated_at": "2026-12-27T10:49:47Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/52097340872"
+      "created_at": "2026-12-27T17:37:38Z",
+      "updated_at": "2026-12-27T17:37:47Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/52146273403"
     },
     "Traffic Report": {
-      "id": 51943288619,
+      "id": 52104657707,
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-26T11:47:53Z",
-      "updated_at": "2026-12-26T11:48:19Z",
-      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/51943288619"
+      "created_at": "2026-12-27T11:54:51Z",
+      "updated_at": "2026-12-27T11:55:14Z",
+      "url": "https://github.com/Fadhel-docom/auto-blog/actions/runs/52104657707"
     }
   },
   "quality_gate": {
