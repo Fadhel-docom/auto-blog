@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T13:17:42+00:00",
+  "timestamp": "2027-01-01T13:49:12+00:00",
   "status": "UNAVAILABLE",
   "reason": "GoatCounter HTTP 404",
   "response": "{\"error\":\"not found\"}"
